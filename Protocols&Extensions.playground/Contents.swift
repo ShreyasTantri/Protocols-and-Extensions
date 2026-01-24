@@ -87,6 +87,8 @@ structCar.printDetails()
 
 let classUser = ClassUser(name: "ShreyasClass")
 var structUser = StructUser(name: "ShreyasStruct")
+classUser.name = "Shreyas_class"
+structUser.name = "Shreyas_struct"
 classUser.printDetails()
 structUser.printDetails()
 
